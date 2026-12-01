@@ -1,0 +1,17 @@
+void main(){
+  final item = [
+    {'name': 'Mouse','price':190},
+    {'name': 'Keyboard','price':2500},
+    {'name': 'Monitor','price':6900}
+
+
+  ];
+
+  final names = item
+  .where((it)=>(it['price'] as int) >= 1000)
+  .map((it)=>it['name'])
+  .toList();
+
+  print(names);
+
+}
